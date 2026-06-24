@@ -1,0 +1,6 @@
+pyspark==3.5.1
+kafka-python==2.0.2
+pandas==2.1.4
+matplotlib==3.8.2
+pyarrow==14.0.2
+plotly==5.18.0
