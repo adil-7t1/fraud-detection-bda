@@ -6,7 +6,7 @@ Real-time fraud detection pipeline built on **6.3M+ transactions** using Apache 
 
 This project detects fraudulent financial transactions in a streaming setup. Transactions are produced into a Kafka topic, consumed and scored by a PySpark Structured Streaming job, and the results feed a live dashboard. A separate batch training pipeline trains the detection model on historical data.
 
-The dataset is extremely imbalanced — only **0.13%** of transactions are fraudulent — so the pipeline uses **SMOTE oversampling** and evaluates with metrics suited to imbalanced classification: **ROC-AUC, Precision–Recall and F1**, instead of plain accuracy.
+The dataset is extremely imbalanced (only **0.13%** of transactions are fraudulent), so the pipeline uses **SMOTE oversampling** and evaluates with metrics suited to imbalanced classification: **ROC-AUC, Precision-Recall and F1**, instead of plain accuracy.
 
 ## Architecture
 
@@ -52,7 +52,7 @@ Then run the producer and the streaming consumer from `scripts/` to see transact
 
 - End-to-end streaming pipeline: Kafka ingestion → Spark scoring → live dashboard
 - Handles extreme class imbalance (0.13% fraud) with SMOTE
-- Evaluated with ROC-AUC, Precision–Recall and F1
+- Evaluated with ROC-AUC, Precision-Recall and F1
 - Fully containerized with Docker Compose
 
 ---
